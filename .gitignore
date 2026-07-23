@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+reports/
+*.log
+
+# Keep generated/private network data out of the repository.
+*.json
+*.pcap
+*.pcapng
+*.csv
+
+# Keep sample fixtures.
+!sample_data/
+!sample_data/*.csv
+!README.md
